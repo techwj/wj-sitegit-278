@@ -1,0 +1,59 @@
+{
+  "siteId": "sitting-shoulder-neck-relief",
+  "generatedAt": "2026-06-05T13:41:37.663425",
+  "categories": [
+    "beginner-sitting-shoulder-neck-relief",
+    "advanced-sitting-shoulder-neck-relief",
+    "tips-sitting-shoulder-neck-relief",
+    "history-sitting-shoulder-neck-relief",
+    "trending-sitting-shoulder-neck-relief",
+    "tutorials-sitting-shoulder-neck-relief"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-sitting-shoulder-neck-relief",
+      "category_name": "Beginner Sitting Shoulder Neck Relief"
+    },
+    {
+      "category_slug": "advanced-sitting-shoulder-neck-relief",
+      "category_name": "Advanced Sitting Shoulder Neck Relief"
+    },
+    {
+      "category_slug": "tips-sitting-shoulder-neck-relief",
+      "category_name": "Sitting Shoulder Neck Relief Tips"
+    },
+    {
+      "category_slug": "history-sitting-shoulder-neck-relief",
+      "category_name": "Sitting Shoulder Neck Relief History"
+    },
+    {
+      "category_slug": "trending-sitting-shoulder-neck-relief",
+      "category_name": "Trending Sitting Shoulder Neck Relief"
+    },
+    {
+      "category_slug": "tutorials-sitting-shoulder-neck-relief",
+      "category_name": "Sitting Shoulder Neck Relief Tutorials"
+    }
+  ],
+  "articleCount": 108,
+  "design": {
+    "site_id": "sitting-shoulder-neck-relief",
+    "color_scheme": {
+      "name": "Warm Orange",
+      "primary": "#c2410c",
+      "secondary": "#f97316",
+      "accent": "#fdba74",
+      "background": "#fff7ed",
+      "text": "#7c2d12",
+      "light": "#ffedd5"
+    },
+    "font": {
+      "family": "Inter, system-ui, -apple-system, sans-serif",
+      "heading": "Inter",
+      "body": "Inter"
+    },
+    "layout": "topbar",
+    "site_title": "Sitting Shoulder Neck Relief Central",
+    "articles_per_row": 1
+  }
+}
